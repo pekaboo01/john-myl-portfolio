@@ -308,7 +308,7 @@ const LovePage = () => {
             <div className="photo-frame">
               <div className="photo-wrapper" onClick={handleImageClick}>
                 <img 
-                  src="/images/us-dark.jpg" 
+                  src="/images/us-lightdark.jpg" 
                   alt="John and Mary" 
                   className="photo-image"
                   onError={(e) => {
