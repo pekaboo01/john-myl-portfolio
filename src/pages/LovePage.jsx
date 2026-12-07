@@ -294,11 +294,13 @@ const LovePage = () => {
             <h2 className="valentine-title">
               <i>BEBU</i> 
             </h2>
+            {/*}
             <div className="title-hearts">
               <span className="heart-emoji">💕</span>
               <span className="heart-emoji">💖</span>
               <span className="heart-emoji">💗</span>
             </div>
+            */}
           </div>
 
           {/* Photo Section */}
