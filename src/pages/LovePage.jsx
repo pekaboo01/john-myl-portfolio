@@ -291,8 +291,8 @@ const LovePage = () => {
             <h1 className="valentine-title">
               Happy Valentine's Day
             </h1>
-            <h2 className="valentine-name">
-              <i>BEBU!!!</i> 
+            <h2 className="valentine-title">
+              <i>BEBU</i> 
             </h2>
             <div className="title-hearts">
               <span className="heart-emoji">💕</span>
